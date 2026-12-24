@@ -1,0 +1,48 @@
+{
+  "name": "@local/dsh-mcstructure",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minecraft Bedrock .mcstructure reader, editor, transformer and command-chain tooling for DeepSeek Harness.",
+  "license": "MIT",
+  "author": "LinlinMou",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "minecraft",
+    "minecraft-bedrock",
+    "mcstructure",
+    "nbt",
+    "command-blocks"
+  ],
+  "homepage": "https://github.com/LinlinMou/dsh-mcstructure#readme",
+  "bugs": {
+    "url": "https://github.com/LinlinMou/dsh-mcstructure/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LinlinMou/dsh-mcstructure.git"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/core.test.js test/tools.test.js",
+    "test:samples": "node scripts/verify-local-samples.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

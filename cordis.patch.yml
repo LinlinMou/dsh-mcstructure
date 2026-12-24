@@ -1,0 +1,3 @@
+- insert:
+    - id: mcstructure
+      name: '@local/dsh-mcstructure'
